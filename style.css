@@ -1,0 +1,98 @@
+@import url('https://fonts.googleapis.com/css2?family=Oswald:wght@300;500&family=Roboto:wght@300;400&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: "Roboto";
+    background: #303841;
+    color: #333;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+main {
+    display: grid;
+    grid-template-rows: auto 1fr;
+    grid-template-columns: 2fr 1fr;
+    grid-template-areas: 
+        "header header"
+        "article aside";
+    gap: 20px;
+    width: 1000px;
+    background: #fff;
+    border-radius: 12px;
+    padding: 20px;
+}
+
+header {
+    grid-area: header;
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    background: #ececec;
+    padding: 15px;
+    border-radius: 10px;
+}
+
+header img {
+    width: 100px;
+    height: 100px;
+    border-radius: 50%;
+    border: 3px solid #555;
+}
+
+header h1 {
+    font-family: "Oswald";
+    color: #222;
+}
+
+article {
+    grid-area: article;
+    background: #fafafa;
+    padding: 20px;
+    border-radius: 10px;
+}
+
+article h2 {
+    font-family: "Oswald";
+    color: #444;
+    margin-bottom: 15px;
+}
+
+aside {
+    grid-area: aside;
+    background: #f7f7f7;
+    padding: 20px;
+    border-radius: 10px;
+}
+
+aside h2 {
+    font-family: "Oswald";
+    color: #444;
+    margin-bottom: 10px;
+}
+
+aside ul {
+    list-style: none;
+}
+
+aside li {
+    background: #e0e0e0;
+    margin: 8px;
+    padding: 10px;
+    border-radius: 6px;
+    transition: 0.5s;
+}
+
+aside li:hover {
+    background: #303841;
+    color: white;
+}
+
+
+
